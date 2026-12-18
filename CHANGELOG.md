@@ -1,0 +1,2 @@
+- Added Fabric 26.4 version.
+- Fixed min and max delay sliders being reverted to default values by Sodium when they're not multiples of 10.
